@@ -1,0 +1,1 @@
+﻿DELETE FROM Tbl_Doktorlar WHERE Doktorid = 1
